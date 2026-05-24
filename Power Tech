@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power Tech Solar Energy & Equipments Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }body {
+  background: #f5f7fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+  url('https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1600&auto=format&fit=crop') center/cover;
+  height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.85);
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+nav h1 {
+  color: #ffcc00;
+  font-size: 24px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+.hero h2 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #ffcc00;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 40px;
+  color: #0d1b2a;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.service-box {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-8px);
+}
+
+.service-box h3 {
+  margin-bottom: 15px;
+  color: #ff9900;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.project-card div {
+  padding: 20px;
+}
+
+.stats {
+  background: #0d1b2a;
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  font-size: 45px;
+  color: #ffcc00;
+}
+
+.contact {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact form {
+  display: grid;
+  gap: 20px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.contact button {
+  background: #ffcc00;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+footer {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 15px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+@media(max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  nav ul {
+    margin-top: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h2 {
+    font-size: 36px;
+  }
+}
+
+  </style>
+</head>
+<body>  <nav>
+    <h1>Power Tech Solar Energy</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>  <header id="home">
+    <div class="hero">
+      <h2>Clean Energy For A Better Future</h2>
+      <p>
+        Power Tech Solar Energy & Equipments Company provides high-quality solar panel installations,
+        solar water heaters, inverter systems, and renewable energy solutions for homes and businesses.
+      </p>
+      <a href="#contact" class="btn">Get Free Consultation</a>
+    </div>
+  </header>  <section id="about">
+    <div class="section-title">
+      <h2>About Us</h2>
+    </div><div class="about">
+  <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?q=80&w=1200&auto=format&fit=crop" alt="Solar Company">
+
+  <div>
+    <h3>Trusted Solar Energy Experts</h3>
+    <p>
+      We are committed to delivering reliable and affordable solar energy solutions.
+      Our mission is to help customers reduce electricity bills and move toward a greener future.
+    </p>
+    <br>
+    <p>
+      With professional installation and premium solar products, we provide long-lasting energy systems
+      tailored to homes, offices, commercial buildings, and industries.
+    </p>
+  </div>
+</div>
+
+  </section>  <section id="services">
+    <div class="section-title">
+      <h2>Our Services</h2>
+    </div><div class="services">
+  <div class="service-box">
+    <h3>Solar Panel Installation</h3>
+    <p>Efficient rooftop and ground-mounted solar systems for residential and commercial buildings.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Solar Water Heater</h3>
+    <p>Energy-saving solar water heating systems with advanced technology and long durability.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Inverter & Battery Solutions</h3>
+    <p>Reliable inverter and battery backup systems for uninterrupted power supply.</p>
+  </div>
+
+  <div class="service-box">
+    <h3>Maintenance & Support</h3>
+    <p>Professional maintenance and technical support services for solar systems.</p>
+  </div>
+</div>
+
+  </section>  <section class="stats">
+    <div class="stat-box">
+      <h3>500+</h3>
+      <p>Projects Completed</p>
+    </div><div class="stat-box">
+  <h3>1000+</h3>
+  <p>Happy Customers</p>
+</div>
+
+<div class="stat-box">
+  <h3>10+</h3>
+  <p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+  <h3>24/7</h3>
+  <p>Customer Support</p>
+</div>
+
+  </section>  <section id="projects">
+    <div class="section-title">
+      <h2>Our Projects</h2>
+    </div><div class="projects">
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop" alt="Project 1">
+    <div>
+      <h3>Residential Solar Project</h3>
+      <p>Complete rooftop solar installation for modern homes.</p>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1200&auto=format&fit=crop" alt="Project 2">
+    <div>
+      <h3>Commercial Solar Plant</h3>
+      <p>High-capacity solar systems for commercial buildings and factories.</p>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1200&auto=format&fit=crop" alt="Project 3">
+    <div>
+      <h3>Industrial Energy Solution</h3>
+      <p>Custom renewable energy solutions for industrial operations.</p>
+    </div>
+  </div>
+</div>
+
+  </section>  <section id="contact">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+    </div><div class="contact">
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <br>
+
+  <p><strong>Phone:</strong> +91 7356711088</p>
+  <p><strong>Email:</strong> powertechsolar.intl@gmail.com</p>
+  <p><strong>Location:</strong> Kudikkimotta, Kannur, Kerala, India</p>
+</div>
+
+  </section>  <footer>
+    <p>© 2026 Power Tech Solar Energy. All Rights Reserved.</p>
+  </footer>  <a class="whatsapp" href="https://wa.me/919876543210" target="_blank">
+    WhatsApp Us
+  </a></body>
+</html>
